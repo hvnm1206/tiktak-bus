@@ -15,6 +15,8 @@
     { "name": "NMH Companion", "desc": "Bạn đồng hành AI trò chuyện bằng giọng nói, hay pha trò", "url": "https://nmh-companion.netlify.app/", "netlify": "nmh-companion", "icon": "app", "color": "violet", "tag": "beta" },
     { "name": "NMH Companion (Ngáo Lab)", "desc": "Bản thử nghiệm trợ lý giọng nói Ngáo: nhiều cảm xúc, tự giữ kết nối", "url": "https://ngao-lab.netlify.app/", "netlify": "ngao-lab", "icon": "app", "color": "violet", "tag": "beta" },
     { "name": "Mendo · Báo cáo", "desc": "Báo cáo doanh thu, chi phí, lợi nhuận của Mendo; có hỏi AI", "url": "https://mendo-bao-cao.netlify.app/", "netlify": "mendo-bao-cao", "icon": "coin", "color": "green", "tag": "beta" },
-    { "name": "Mendo Phân Công", "desc": "Phân công công việc theo nhóm, gửi Nhân sự kiểm tra và phát hành", "url": "https://mendo-phan-cong.netlify.app/", "netlify": "mendo-phan-cong", "icon": "tool", "color": "amber", "tag": "beta" }
+    { "name": "Mendo Phân Công", "desc": "Phân công công việc theo nhóm, gửi Nhân sự kiểm tra và phát hành", "url": "https://mendo-phan-cong.netlify.app/", "netlify": "mendo-phan-cong", "icon": "tool", "color": "amber", "tag": "beta" },
+    { "name": "Học cùng Minh", "desc": "Học Toán, Vật lí cùng bố: kế hoạch tuần, bài tập, theo dõi tiến bộ", "url": "https://nmh-hoc-toan.netlify.app/", "netlify": "nmh-hoc-toan", "icon": "star", "color": "green", "tag": "beta" },
+    { "name": "MyDoctor – Bác sĩ riêng", "desc": "Kết nối bệnh nhân với bác sĩ riêng (bản demo)", "url": "https://nmh-mydoctor-demo.netlify.app/", "netlify": "nmh-mydoctor-demo", "icon": "app", "color": "blue", "tag": "beta" }
   ]
 }
