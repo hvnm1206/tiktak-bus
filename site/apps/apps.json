@@ -17,6 +17,18 @@
     { "name": "Mendo · Báo cáo", "desc": "Báo cáo doanh thu, chi phí, lợi nhuận của Mendo; có hỏi AI", "url": "https://mendo-bao-cao.netlify.app/", "netlify": "mendo-bao-cao", "icon": "coin", "color": "green", "tag": "beta" },
     { "name": "Mendo Phân Công", "desc": "Phân công công việc theo nhóm, gửi Nhân sự kiểm tra và phát hành", "url": "https://mendo-phan-cong.netlify.app/", "netlify": "mendo-phan-cong", "icon": "tool", "color": "amber", "tag": "beta" },
     { "name": "Học cùng Minh", "desc": "Học Toán, Vật lí cùng bố: kế hoạch tuần, bài tập, theo dõi tiến bộ", "url": "https://nmh-hoc-toan.netlify.app/", "netlify": "nmh-hoc-toan", "icon": "star", "color": "green", "tag": "beta" },
-    { "name": "MyDoctor – Bác sĩ riêng", "desc": "Kết nối bệnh nhân với bác sĩ riêng (bản demo)", "url": "https://nmh-mydoctor-demo.netlify.app/", "netlify": "nmh-mydoctor-demo", "icon": "app", "color": "blue", "tag": "beta" }
+    { "name": "MyDoctor – Bác sĩ riêng", "desc": "Kết nối bệnh nhân với bác sĩ riêng (bản demo)", "url": "https://nmh-mydoctor-demo.netlify.app/", "netlify": "nmh-mydoctor-demo", "icon": "app", "color": "blue", "tag": "beta" },
+    { "name": "NMH Task Assistant", "desc": "Trợ lý công việc của NMH", "url": "https://nmh-task-assistant.netlify.app/", "netlify": "nmh-task-assistant", "icon": "tool", "color": "violet", "tag": "beta" },
+    { "name": "NMH Toolkit", "desc": "Bộ công cụ NMH (bản demo)", "url": "https://nmh-toolkit-demo.netlify.app/", "netlify": "nmh-toolkit-demo", "icon": "tool", "color": "blue", "tag": "beta" },
+    { "name": "Xử lý vấn đề – NMH Toolkit", "desc": "Giải quyết vấn đề theo từng bước, bản trên NMH Toolkit", "url": "https://nmh-toolkit-xu-ly-van-de.netlify.app/", "netlify": "nmh-toolkit-xu-ly-van-de", "icon": "tool", "color": "violet", "tag": "beta" },
+    { "name": "Xử lý vấn đề 2 – NMH Toolkit", "desc": "Giải quyết vấn đề theo từng bước, bản 2 trên NMH Toolkit", "url": "https://nmh-toolkit-xu-ly-van-de-2.netlify.app/", "netlify": "nmh-toolkit-xu-ly-van-de-2", "icon": "tool", "color": "violet", "tag": "beta" },
+    { "name": "NMH App Builder", "desc": "Máy chủ MCP nội bộ của NMH, dùng công cụ cần token", "url": "https://nmh-app-builder.netlify.app/", "netlify": "nmh-app-builder", "icon": "app", "color": "blue", "tag": "beta" },
+    { "name": "NMH Presence", "desc": "Ứng dụng nội bộ NMH Presence", "url": "https://nmh-presence.netlify.app/", "netlify": "nmh-presence", "icon": "app", "color": "green", "tag": "beta" },
+    { "name": "NMH Sao lưu", "desc": "Công cụ nội bộ sao lưu dữ liệu NMH lên Google Drive", "url": "https://nmh-sao-luu.netlify.app/", "netlify": "nmh-sao-luu", "icon": "tool", "color": "green", "tag": "beta" },
+    { "name": "NMH Connect Test", "desc": "Bản thử kết nối của NMH", "url": "https://nmh-connect-test.netlify.app/", "netlify": "nmh-connect-test", "icon": "app", "color": "blue", "tag": "test" },
+    { "name": "Mendo · Phân công (bản pc)", "desc": "Phân công công việc Mendo", "url": "https://mendo-pc.netlify.app/", "netlify": "mendo-pc", "icon": "tool", "color": "amber", "tag": "beta" },
+    { "name": "Mendo · Phân công (bản thử)", "desc": "Bản thử phân công công việc Mendo", "url": "https://mendo-pc-thu.netlify.app/", "netlify": "mendo-pc-thu", "icon": "tool", "color": "amber", "tag": "test" },
+    { "name": "Mendo – Bản thử giao việc bằng bảng tô", "desc": "Giao việc, tăng ca, điểm danh bằng bảng tô; dữ liệu giả", "url": "https://mendo-pc-banthu.netlify.app/", "netlify": "mendo-pc-banthu", "icon": "tool", "color": "amber", "tag": "test" },
+    { "name": "NMH App (mẫu)", "desc": "Bộ khung mẫu cho app NMH mới", "url": "https://nmh-app-template.netlify.app/", "netlify": "nmh-app-template", "icon": "app", "color": "violet", "tag": "test" }
   ]
 }
