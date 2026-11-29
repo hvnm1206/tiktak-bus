@@ -29,6 +29,9 @@
     { "name": "Mendo · Phân công (bản pc)", "desc": "Phân công công việc Mendo", "url": "https://mendo-pc.netlify.app/", "netlify": "mendo-pc", "icon": "tool", "color": "amber", "tag": "beta" },
     { "name": "Mendo · Phân công (bản thử)", "desc": "Bản thử phân công công việc Mendo", "url": "https://mendo-pc-thu.netlify.app/", "netlify": "mendo-pc-thu", "icon": "tool", "color": "amber", "tag": "test" },
     { "name": "Mendo – Bản thử giao việc bằng bảng tô", "desc": "Giao việc, tăng ca, điểm danh bằng bảng tô; dữ liệu giả", "url": "https://mendo-pc-banthu.netlify.app/", "netlify": "mendo-pc-banthu", "icon": "tool", "color": "amber", "tag": "test" },
-    { "name": "NMH App (mẫu)", "desc": "Bộ khung mẫu cho app NMH mới", "url": "https://nmh-app-template.netlify.app/", "netlify": "nmh-app-template", "icon": "app", "color": "violet", "tag": "test" }
+    { "name": "NMH App (mẫu)", "desc": "Bộ khung mẫu cho app NMH mới", "url": "https://nmh-app-template.netlify.app/", "netlify": "nmh-app-template", "icon": "app", "color": "violet", "tag": "test" },
+    { "name": "NMH Ngụ ngôn Studio", "desc": "Dựng phim ngụ ngôn theo tập và cảnh bằng AI, duyệt sửa từng cảnh", "url": "https://nmh-ngu-ngon-studio.netlify.app/", "netlify": "nmh-ngu-ngon-studio", "icon": "star", "color": "violet", "tag": "beta" },
+    { "name": "NMH máy phim", "desc": "Đường gọi GPT của máy phim NMH", "url": "https://nmh-may-phim-nao.netlify.app/", "netlify": "nmh-may-phim-nao", "icon": "tool", "color": "violet", "tag": "beta" },
+    { "name": "NMH Jig Designer", "desc": "Thiết kế đồ gá: xem mô hình CAD 3D, nhập STEP, đo kích thước", "url": "https://nmh-jig-designer.netlify.app/", "netlify": "nmh-jig-designer", "icon": "tool", "color": "blue", "tag": "beta" }
   ]
 }
