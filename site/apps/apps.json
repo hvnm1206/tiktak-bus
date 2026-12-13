@@ -36,6 +36,9 @@
     { "name": "NMH Pose Lab", "desc": "Thử nghiệm gợi ý tư thế chụp ảnh từ ảnh khách tại hiện trường", "url": "https://nmh-pose-lab.netlify.app/", "netlify": "nmh-pose-lab", "icon": "star", "color": "violet", "tag": "beta" },
     { "name": "NMH · Dây chuyền làm phim", "desc": "Dây chuyền làm phim theo từng công đoạn", "url": "https://nmh-day-chuyen-phim.netlify.app/", "netlify": "nmh-day-chuyen-phim", "icon": "app", "color": "amber", "tag": "beta" },
     { "name": "NMH Quy trình", "desc": "Mô tả quy trình, AI vẽ lưu đồ, lưu lịch sử ban hành và xuất Word", "url": "https://nmh-quy-trinh.netlify.app/", "netlify": "nmh-quy-trinh", "icon": "tool", "color": "blue", "tag": "beta" },
-    { "name": "10A5 Class Hub", "desc": "Một tập thể. Một hành trình. Một câu chuyện. — Lớp 10A5, 2026–2029", "url": "https://10a5-class-hub.netlify.app/", "netlify": "10a5-class-hub", "icon": "app", "color": "green", "tag": "beta" }
+    { "name": "10A5 Class Hub", "desc": "Một tập thể. Một hành trình. Một câu chuyện. — Lớp 10A5, 2026–2029", "url": "https://10a5-class-hub.netlify.app/", "netlify": "10a5-class-hub", "icon": "app", "color": "green", "tag": "beta" },
+    { "name": "Săn Sales", "desc": "Quanh đây có gì sale? Tìm khuyến mãi gần bạn, có xác minh nguồn", "url": "https://nmh-local-sale.netlify.app/", "netlify": "nmh-local-sale", "icon": "coin", "color": "amber", "tag": "beta" },
+    { "name": "NMH Packaging AI", "desc": "Công cụ AI hỗ trợ thiết kế bao bì của NMH", "url": "https://nmh-packaging-ai.netlify.app/", "netlify": "nmh-packaging-ai", "icon": "tool", "color": "blue", "tag": "beta" },
+    { "name": "NMH Story Lab", "desc": "Đường chuyển tiếp (relay) nội bộ cho phòng thử truyện NMH", "url": "https://nmh-story-lab.netlify.app/", "netlify": "nmh-story-lab", "icon": "star", "color": "violet", "tag": "beta" }
   ]
 }
