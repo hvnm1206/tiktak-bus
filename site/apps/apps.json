@@ -1,44 +1,373 @@
 {
   "_ghi_chu": "Danh sách app NMH. Mỗi app một dòng. netlify = tên project Netlify (để đối chiếu tự động). tag: live | beta | test",
   "apps": [
-    { "name": "Tiktak Bus", "desc": "Tìm đường xe buýt Hà Nội, nhắc xuống xe", "url": "https://bus.nomahubvn.com/", "netlify": "tiktak-bus", "icon": "bus", "color": "blue", "tag": "live" },
-    { "name": "TikTak Đi Bộ", "desc": "Đi bộ thể thao, đếm bước, theo thể trạng", "url": "https://bus.nomahubvn.com/dibo/", "icon": "walk", "color": "green", "tag": "beta" },
-    { "name": "TikTak Đi Bộ cho Android", "desc": "Tải app Android, đếm bước cả khi tắt màn hình", "url": "https://tiktak-dibo.netlify.app/", "netlify": "tiktak-dibo", "icon": "walk", "color": "green", "tag": "beta" },
-    { "name": "Thời khoá biểu", "desc": "Lịch học, học thêm, bài tập; bố mẹ xem cùng con và gửi lời nhắc", "url": "https://nmh-tkb.netlify.app/", "netlify": "nmh-tkb", "icon": "app", "color": "violet", "tag": "beta" },
-    { "name": "TikTak Taxi", "desc": "Gọi taxi một chạm", "url": "https://tiktak-taxi.netlify.app/", "netlify": "tiktak-taxi", "icon": "car", "color": "amber", "tag": "beta" },
-    { "name": "CMT", "desc": "Kho trải nghiệm tốt: hỏi và mách nhau", "url": "https://nmh-cmt.netlify.app/", "netlify": "nmh-cmt", "icon": "star", "color": "amber", "tag": "beta" },
-    { "name": "NMH Xử lý vấn đề", "desc": "Giải quyết vấn đề theo từng bước", "url": "https://nmh-xu-ly-van-de.netlify.app/", "netlify": "nmh-xu-ly-van-de", "icon": "tool", "color": "violet", "tag": "beta" },
-    { "name": "Mendo Chi phí", "desc": "Quản lý chi phí (bản thử)", "url": "https://mendo-chi-phi-test.netlify.app/", "netlify": "mendo-chi-phi-test", "icon": "coin", "color": "violet", "tag": "test" },
-    { "name": "CT3A của tôi", "desc": "Kênh liên lạc cư dân, Ban quản lý và bảo vệ tòa CT3A", "url": "https://ct3a-cua-toi.netlify.app/", "netlify": "ct3a-cua-toi", "icon": "app", "color": "blue", "tag": "beta" },
-    { "name": "Nghe Tiếng Anh NMH", "desc": "Viết dàn ý tiếng Việt, AI phát triển thành bài, dịch và đọc tiếng Anh", "url": "https://nmh-nghe-tieng-anh.netlify.app/", "netlify": "nmh-nghe-tieng-anh", "icon": "star", "color": "green", "tag": "beta" },
-    { "name": "Ngáo", "desc": "Trợ lý AI trò chuyện bằng giọng nói, nhiều tính cách", "url": "https://ngao-nmh.netlify.app/", "netlify": "ngao-nmh", "icon": "app", "color": "violet", "tag": "beta" },
-    { "name": "NMH Companion", "desc": "Bạn đồng hành AI trò chuyện bằng giọng nói, hay pha trò", "url": "https://nmh-companion.netlify.app/", "netlify": "nmh-companion", "icon": "app", "color": "violet", "tag": "beta" },
-    { "name": "NMH Companion (Ngáo Lab)", "desc": "Bản thử nghiệm trợ lý giọng nói Ngáo: nhiều cảm xúc, tự giữ kết nối", "url": "https://ngao-lab.netlify.app/", "netlify": "ngao-lab", "icon": "app", "color": "violet", "tag": "beta" },
-    { "name": "Mendo · Báo cáo", "desc": "Báo cáo doanh thu, chi phí, lợi nhuận của Mendo; có hỏi AI", "url": "https://mendo-bao-cao.netlify.app/", "netlify": "mendo-bao-cao", "icon": "coin", "color": "green", "tag": "beta" },
-    { "name": "Mendo Phân Công", "desc": "Phân công công việc theo nhóm, gửi Nhân sự kiểm tra và phát hành", "url": "https://mendo-phan-cong.netlify.app/", "netlify": "mendo-phan-cong", "icon": "tool", "color": "amber", "tag": "beta" },
-    { "name": "Học cùng Minh", "desc": "Học Toán, Vật lí cùng bố: kế hoạch tuần, bài tập, theo dõi tiến bộ", "url": "https://nmh-hoc-toan.netlify.app/", "netlify": "nmh-hoc-toan", "icon": "star", "color": "green", "tag": "beta" },
-    { "name": "MyDoctor – Bác sĩ riêng", "desc": "Kết nối bệnh nhân với bác sĩ riêng (bản demo)", "url": "https://nmh-mydoctor-demo.netlify.app/", "netlify": "nmh-mydoctor-demo", "icon": "app", "color": "blue", "tag": "beta" },
-    { "name": "NMH Task Assistant", "desc": "Trợ lý công việc của NMH", "url": "https://nmh-task-assistant.netlify.app/", "netlify": "nmh-task-assistant", "icon": "tool", "color": "violet", "tag": "beta" },
-    { "name": "NMH Toolkit", "desc": "Bộ công cụ NMH (bản demo)", "url": "https://nmh-toolkit-demo.netlify.app/", "netlify": "nmh-toolkit-demo", "icon": "tool", "color": "blue", "tag": "beta" },
-    { "name": "Xử lý vấn đề – NMH Toolkit", "desc": "Giải quyết vấn đề theo từng bước, bản trên NMH Toolkit", "url": "https://nmh-toolkit-xu-ly-van-de.netlify.app/", "netlify": "nmh-toolkit-xu-ly-van-de", "icon": "tool", "color": "violet", "tag": "beta" },
-    { "name": "Xử lý vấn đề 2 – NMH Toolkit", "desc": "Giải quyết vấn đề theo từng bước, bản 2 trên NMH Toolkit", "url": "https://nmh-toolkit-xu-ly-van-de-2.netlify.app/", "netlify": "nmh-toolkit-xu-ly-van-de-2", "icon": "tool", "color": "violet", "tag": "beta" },
-    { "name": "NMH App Builder", "desc": "Máy chủ MCP nội bộ của NMH, dùng công cụ cần token", "url": "https://nmh-app-builder.netlify.app/", "netlify": "nmh-app-builder", "icon": "app", "color": "blue", "tag": "beta" },
-    { "name": "NMH Presence", "desc": "Ứng dụng nội bộ NMH Presence", "url": "https://nmh-presence.netlify.app/", "netlify": "nmh-presence", "icon": "app", "color": "green", "tag": "beta" },
-    { "name": "NMH Sao lưu", "desc": "Công cụ nội bộ sao lưu dữ liệu NMH lên Google Drive", "url": "https://nmh-sao-luu.netlify.app/", "netlify": "nmh-sao-luu", "icon": "tool", "color": "green", "tag": "beta" },
-    { "name": "NMH Connect Test", "desc": "Bản thử kết nối của NMH", "url": "https://nmh-connect-test.netlify.app/", "netlify": "nmh-connect-test", "icon": "app", "color": "blue", "tag": "test" },
-    { "name": "Mendo · Phân công (bản pc)", "desc": "Phân công công việc Mendo", "url": "https://mendo-pc.netlify.app/", "netlify": "mendo-pc", "icon": "tool", "color": "amber", "tag": "beta" },
-    { "name": "Mendo · Phân công (bản thử)", "desc": "Bản thử phân công công việc Mendo", "url": "https://mendo-pc-thu.netlify.app/", "netlify": "mendo-pc-thu", "icon": "tool", "color": "amber", "tag": "test" },
-    { "name": "Mendo – Bản thử giao việc bằng bảng tô", "desc": "Giao việc, tăng ca, điểm danh bằng bảng tô; dữ liệu giả", "url": "https://mendo-pc-banthu.netlify.app/", "netlify": "mendo-pc-banthu", "icon": "tool", "color": "amber", "tag": "test" },
-    { "name": "NMH App (mẫu)", "desc": "Bộ khung mẫu cho app NMH mới", "url": "https://nmh-app-template.netlify.app/", "netlify": "nmh-app-template", "icon": "app", "color": "violet", "tag": "test" },
-    { "name": "NMH Ngụ ngôn Studio", "desc": "Dựng phim ngụ ngôn theo tập và cảnh bằng AI, duyệt sửa từng cảnh", "url": "https://nmh-ngu-ngon-studio.netlify.app/", "netlify": "nmh-ngu-ngon-studio", "icon": "star", "color": "violet", "tag": "beta" },
-    { "name": "NMH máy phim", "desc": "Đường gọi GPT của máy phim NMH", "url": "https://nmh-may-phim-nao.netlify.app/", "netlify": "nmh-may-phim-nao", "icon": "tool", "color": "violet", "tag": "beta" },
-    { "name": "NMH Jig Designer", "desc": "Thiết kế đồ gá: xem mô hình CAD 3D, nhập STEP, đo kích thước", "url": "https://nmh-jig-designer.netlify.app/", "netlify": "nmh-jig-designer", "icon": "tool", "color": "blue", "tag": "beta" },
-    { "name": "NMH Pose Lab", "desc": "Thử nghiệm gợi ý tư thế chụp ảnh từ ảnh khách tại hiện trường", "url": "https://nmh-pose-lab.netlify.app/", "netlify": "nmh-pose-lab", "icon": "star", "color": "violet", "tag": "beta" },
-    { "name": "NMH · Dây chuyền làm phim", "desc": "Dây chuyền làm phim theo từng công đoạn", "url": "https://nmh-day-chuyen-phim.netlify.app/", "netlify": "nmh-day-chuyen-phim", "icon": "app", "color": "amber", "tag": "beta" },
-    { "name": "NMH Quy trình", "desc": "Mô tả quy trình, AI vẽ lưu đồ, lưu lịch sử ban hành và xuất Word", "url": "https://nmh-quy-trinh.netlify.app/", "netlify": "nmh-quy-trinh", "icon": "tool", "color": "blue", "tag": "beta" },
-    { "name": "10A5 Class Hub", "desc": "Một tập thể. Một hành trình. Một câu chuyện. — Lớp 10A5, 2026–2029", "url": "https://10a5-class-hub.netlify.app/", "netlify": "10a5-class-hub", "icon": "app", "color": "green", "tag": "beta" },
-    { "name": "Săn Sales", "desc": "Quanh đây có gì sale? Tìm khuyến mãi gần bạn, có xác minh nguồn", "url": "https://nmh-local-sale.netlify.app/", "netlify": "nmh-local-sale", "icon": "coin", "color": "amber", "tag": "beta" },
-    { "name": "NMH Packaging AI", "desc": "Công cụ AI hỗ trợ thiết kế bao bì của NMH", "url": "https://nmh-packaging-ai.netlify.app/", "netlify": "nmh-packaging-ai", "icon": "tool", "color": "blue", "tag": "beta" },
-    { "name": "NMH Story Lab", "desc": "Đường chuyển tiếp (relay) nội bộ cho phòng thử truyện NMH", "url": "https://nmh-story-lab.netlify.app/", "netlify": "nmh-story-lab", "icon": "star", "color": "violet", "tag": "beta" }
+    {
+      "name": "Tiktak Bus",
+      "desc": "Tìm đường xe buýt Hà Nội, nhắc xuống xe",
+      "url": "https://bus.nomahubvn.com/",
+      "netlify": "tiktak-bus",
+      "icon": "bus",
+      "color": "blue",
+      "tag": "live"
+    },
+    {
+      "name": "TikTak Đi Bộ",
+      "desc": "Đi bộ thể thao, đếm bước, theo thể trạng",
+      "url": "https://bus.nomahubvn.com/dibo/",
+      "icon": "walk",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "TikTak Đi Bộ cho Android",
+      "desc": "Tải app Android, đếm bước cả khi tắt màn hình",
+      "url": "https://tiktak-dibo.netlify.app/",
+      "netlify": "tiktak-dibo",
+      "icon": "walk",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "Thời khoá biểu",
+      "desc": "Lịch học, học thêm, bài tập; bố mẹ xem cùng con và gửi lời nhắc",
+      "url": "https://nmh-tkb.netlify.app/",
+      "netlify": "nmh-tkb",
+      "icon": "app",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "TikTak Taxi",
+      "desc": "Gọi taxi một chạm",
+      "url": "https://tiktak-taxi.netlify.app/",
+      "netlify": "tiktak-taxi",
+      "icon": "car",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "CMT",
+      "desc": "Kho trải nghiệm tốt: hỏi và mách nhau",
+      "url": "https://nmh-cmt.netlify.app/",
+      "netlify": "nmh-cmt",
+      "icon": "star",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Xử lý vấn đề",
+      "desc": "Giải quyết vấn đề theo từng bước",
+      "url": "https://nmh-xu-ly-van-de.netlify.app/",
+      "netlify": "nmh-xu-ly-van-de",
+      "icon": "tool",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "Mendo Chi phí",
+      "desc": "Quản lý chi phí (bản thử)",
+      "url": "https://mendo-chi-phi-test.netlify.app/",
+      "netlify": "mendo-chi-phi-test",
+      "icon": "coin",
+      "color": "violet",
+      "tag": "test"
+    },
+    {
+      "name": "CT3A của tôi",
+      "desc": "Kênh liên lạc cư dân, Ban quản lý và bảo vệ tòa CT3A",
+      "url": "https://ct3a-cua-toi.netlify.app/",
+      "netlify": "ct3a-cua-toi",
+      "icon": "app",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "Nghe Tiếng Anh NMH",
+      "desc": "Viết dàn ý tiếng Việt, AI phát triển thành bài, dịch và đọc tiếng Anh",
+      "url": "https://nmh-nghe-tieng-anh.netlify.app/",
+      "netlify": "nmh-nghe-tieng-anh",
+      "icon": "star",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "Ngáo",
+      "desc": "Trợ lý AI trò chuyện bằng giọng nói, nhiều tính cách",
+      "url": "https://ngao-nmh.netlify.app/",
+      "netlify": "ngao-nmh",
+      "icon": "app",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Companion",
+      "desc": "Bạn đồng hành AI trò chuyện bằng giọng nói, hay pha trò",
+      "url": "https://nmh-companion.netlify.app/",
+      "netlify": "nmh-companion",
+      "icon": "app",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Companion (Ngáo Lab)",
+      "desc": "Bản thử nghiệm trợ lý giọng nói Ngáo: nhiều cảm xúc, tự giữ kết nối",
+      "url": "https://ngao-lab.netlify.app/",
+      "netlify": "ngao-lab",
+      "icon": "app",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "Mendo · Báo cáo",
+      "desc": "Báo cáo doanh thu, chi phí, lợi nhuận của Mendo; có hỏi AI",
+      "url": "https://mendo-bao-cao.netlify.app/",
+      "netlify": "mendo-bao-cao",
+      "icon": "coin",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "Mendo Phân Công",
+      "desc": "Phân công công việc theo nhóm, gửi Nhân sự kiểm tra và phát hành",
+      "url": "https://mendo-phan-cong.netlify.app/",
+      "netlify": "mendo-phan-cong",
+      "icon": "tool",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "Học cùng Minh",
+      "desc": "Học Toán, Vật lí cùng bố: kế hoạch tuần, bài tập, theo dõi tiến bộ",
+      "url": "https://nmh-hoc-toan.netlify.app/",
+      "netlify": "nmh-hoc-toan",
+      "icon": "star",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "MyDoctor – Bác sĩ riêng",
+      "desc": "Kết nối bệnh nhân với bác sĩ riêng (bản demo)",
+      "url": "https://nmh-mydoctor-demo.netlify.app/",
+      "netlify": "nmh-mydoctor-demo",
+      "icon": "app",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Task Assistant",
+      "desc": "Trợ lý công việc của NMH",
+      "url": "https://nmh-task-assistant.netlify.app/",
+      "netlify": "nmh-task-assistant",
+      "icon": "tool",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Toolkit",
+      "desc": "Bộ công cụ NMH (bản demo)",
+      "url": "https://nmh-toolkit-demo.netlify.app/",
+      "netlify": "nmh-toolkit-demo",
+      "icon": "tool",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "Xử lý vấn đề – NMH Toolkit",
+      "desc": "Giải quyết vấn đề theo từng bước, bản trên NMH Toolkit",
+      "url": "https://nmh-toolkit-xu-ly-van-de.netlify.app/",
+      "netlify": "nmh-toolkit-xu-ly-van-de",
+      "icon": "tool",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "Xử lý vấn đề 2 – NMH Toolkit",
+      "desc": "Giải quyết vấn đề theo từng bước, bản 2 trên NMH Toolkit",
+      "url": "https://nmh-toolkit-xu-ly-van-de-2.netlify.app/",
+      "netlify": "nmh-toolkit-xu-ly-van-de-2",
+      "icon": "tool",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH App Builder",
+      "desc": "Máy chủ MCP nội bộ của NMH, dùng công cụ cần token",
+      "url": "https://nmh-app-builder.netlify.app/",
+      "netlify": "nmh-app-builder",
+      "icon": "app",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Presence",
+      "desc": "Ứng dụng nội bộ NMH Presence",
+      "url": "https://nmh-presence.netlify.app/",
+      "netlify": "nmh-presence",
+      "icon": "app",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Sao lưu",
+      "desc": "Công cụ nội bộ sao lưu dữ liệu NMH lên Google Drive",
+      "url": "https://nmh-sao-luu.netlify.app/",
+      "netlify": "nmh-sao-luu",
+      "icon": "tool",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Connect Test",
+      "desc": "Bản thử kết nối của NMH",
+      "url": "https://nmh-connect-test.netlify.app/",
+      "netlify": "nmh-connect-test",
+      "icon": "app",
+      "color": "blue",
+      "tag": "test"
+    },
+    {
+      "name": "Mendo · Phân công (bản pc)",
+      "desc": "Phân công công việc Mendo",
+      "url": "https://mendo-pc.netlify.app/",
+      "netlify": "mendo-pc",
+      "icon": "tool",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "Mendo · Phân công (bản thử)",
+      "desc": "Bản thử phân công công việc Mendo",
+      "url": "https://mendo-pc-thu.netlify.app/",
+      "netlify": "mendo-pc-thu",
+      "icon": "tool",
+      "color": "amber",
+      "tag": "test"
+    },
+    {
+      "name": "Mendo – Bản thử giao việc bằng bảng tô",
+      "desc": "Giao việc, tăng ca, điểm danh bằng bảng tô; dữ liệu giả",
+      "url": "https://mendo-pc-banthu.netlify.app/",
+      "netlify": "mendo-pc-banthu",
+      "icon": "tool",
+      "color": "amber",
+      "tag": "test"
+    },
+    {
+      "name": "NMH App (mẫu)",
+      "desc": "Bộ khung mẫu cho app NMH mới",
+      "url": "https://nmh-app-template.netlify.app/",
+      "netlify": "nmh-app-template",
+      "icon": "app",
+      "color": "violet",
+      "tag": "test"
+    },
+    {
+      "name": "NMH Ngụ ngôn Studio",
+      "desc": "Dựng phim ngụ ngôn theo tập và cảnh bằng AI, duyệt sửa từng cảnh",
+      "url": "https://nmh-ngu-ngon-studio.netlify.app/",
+      "netlify": "nmh-ngu-ngon-studio",
+      "icon": "star",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH máy phim",
+      "desc": "Đường gọi GPT của máy phim NMH",
+      "url": "https://nmh-may-phim-nao.netlify.app/",
+      "netlify": "nmh-may-phim-nao",
+      "icon": "tool",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Jig Designer",
+      "desc": "Thiết kế đồ gá: xem mô hình CAD 3D, nhập STEP, đo kích thước",
+      "url": "https://nmh-jig-designer.netlify.app/",
+      "netlify": "nmh-jig-designer",
+      "icon": "tool",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Pose Lab",
+      "desc": "Thử nghiệm gợi ý tư thế chụp ảnh từ ảnh khách tại hiện trường",
+      "url": "https://nmh-pose-lab.netlify.app/",
+      "netlify": "nmh-pose-lab",
+      "icon": "star",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH · Dây chuyền làm phim",
+      "desc": "Dây chuyền làm phim theo từng công đoạn",
+      "url": "https://nmh-day-chuyen-phim.netlify.app/",
+      "netlify": "nmh-day-chuyen-phim",
+      "icon": "app",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Quy trình",
+      "desc": "Mô tả quy trình, AI vẽ lưu đồ, lưu lịch sử ban hành và xuất Word",
+      "url": "https://nmh-quy-trinh.netlify.app/",
+      "netlify": "nmh-quy-trinh",
+      "icon": "tool",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "10A5 Class Hub",
+      "desc": "Một tập thể. Một hành trình. Một câu chuyện. — Lớp 10A5, 2026–2029",
+      "url": "https://10a5-class-hub.netlify.app/",
+      "netlify": "10a5-class-hub",
+      "icon": "app",
+      "color": "green",
+      "tag": "beta"
+    },
+    {
+      "name": "Săn Sales",
+      "desc": "Quanh đây có gì sale? Tìm khuyến mãi gần bạn, có xác minh nguồn",
+      "url": "https://nmh-local-sale.netlify.app/",
+      "netlify": "nmh-local-sale",
+      "icon": "coin",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Packaging AI",
+      "desc": "Công cụ AI hỗ trợ thiết kế bao bì của NMH",
+      "url": "https://nmh-packaging-ai.netlify.app/",
+      "netlify": "nmh-packaging-ai",
+      "icon": "tool",
+      "color": "blue",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Story Lab",
+      "desc": "Đường chuyển tiếp (relay) nội bộ cho phòng thử truyện NMH",
+      "url": "https://nmh-story-lab.netlify.app/",
+      "netlify": "nmh-story-lab",
+      "icon": "star",
+      "color": "violet",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Speaker Lab",
+      "desc": "Thiết kế thùng loa: tự tìm tỉ lệ thùng, tính theo thông số loa",
+      "url": "https://nmh-speaker-lab.netlify.app/",
+      "netlify": "nmh-speaker-lab",
+      "icon": "tool",
+      "color": "amber",
+      "tag": "beta"
+    },
+    {
+      "name": "NMH Business Radio",
+      "desc": "Kênh radio kinh doanh thử nghiệm, MC AI đọc tiếng Việt",
+      "url": "https://nmh-ai-radio-poc.netlify.app/",
+      "netlify": "nmh-ai-radio-poc",
+      "icon": "star",
+      "color": "blue",
+      "tag": "beta"
+    }
   ]
 }
