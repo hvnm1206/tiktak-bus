@@ -41,6 +41,8 @@
     { "name": "NMH Packaging AI", "desc": "Công cụ AI hỗ trợ thiết kế bao bì của NMH", "url": "https://nmh-packaging-ai.netlify.app/", "netlify": "nmh-packaging-ai", "icon": "tool", "color": "blue", "tag": "beta" },
     { "name": "NMH Story Lab", "desc": "Đường chuyển tiếp (relay) nội bộ cho phòng thử truyện NMH", "url": "https://nmh-story-lab.netlify.app/", "netlify": "nmh-story-lab", "icon": "star", "color": "violet", "tag": "beta" },
     { "name": "NMH Speaker Lab", "desc": "Thiết kế thùng loa: tự tìm tỉ lệ thùng, tính theo thông số loa", "url": "https://nmh-speaker-lab.netlify.app/", "netlify": "nmh-speaker-lab", "icon": "tool", "color": "amber", "tag": "beta" },
-    { "name": "NMH Business Radio", "desc": "Kênh radio kinh doanh thử nghiệm, MC AI đọc tiếng Việt", "url": "https://nmh-ai-radio-poc.netlify.app/", "netlify": "nmh-ai-radio-poc", "icon": "star", "color": "blue", "tag": "beta" }
+    { "name": "NMH Business Radio", "desc": "Kênh radio kinh doanh thử nghiệm, MC AI đọc tiếng Việt", "url": "https://nmh-ai-radio-poc.netlify.app/", "netlify": "nmh-ai-radio-poc", "icon": "star", "color": "blue", "tag": "beta" },
+    { "name": "NMH Hidden Message", "desc": "Tạo ảnh 3D ẩn chữ (autostereogram) để gửi lời nhắn bí mật", "url": "https://nmh-autostereogram-factory.netlify.app/", "netlify": "nmh-autostereogram-factory", "icon": "star", "color": "violet", "tag": "beta" },
+    { "name": "NMH Vision Lab V0.1", "desc": "Thử nghiệm xử lý ảnh giúp nhìn rõ chữ, số và văn bản", "url": "https://nmh-vision-lab.netlify.app/", "netlify": "nmh-vision-lab", "icon": "tool", "color": "blue", "tag": "beta" }
   ]
 }
